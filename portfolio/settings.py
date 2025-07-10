@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 # Add these settings to your existing Django settings.py
 
 # Email configuration for contact form
